@@ -22,7 +22,7 @@ Knee electroarthrography (EAG) classification research that began during my mast
 
 ### BankMichi — Multilingual AI Banking Assistant
 
-Developed independently for the 2026 Finance AI Challenge and subsequently expanded with LLM and Retrieval-Augmented Generation (RAG) capabilities. BankMichi helps foreign residents navigate banking services in South Korea and Japan through multilingual, AI-assisted guidance.
+An independently developed AI application that helps foreign residents navigate banking services in South Korea and Japan. It provides multilingual guidance powered by Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).
 
 ## Technical Skills
 
