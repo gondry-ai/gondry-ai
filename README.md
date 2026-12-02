@@ -18,7 +18,7 @@ Computer vision research on automated okra quality assessment and real-time grad
 
 ### EAG: biomedical signal classification
 
-Knee electroarthrography (EAG) classification research that began during my master's studies and led to a published study I co-authored ([Lee, Jang & Chang, *BMC Musculoskeletal Disorders*, 2025](https://doi.org/10.1186/s12891-025-08939-8)). The repository is a PyTorch reimplementation of the original TensorFlow/Keras pipeline, checked against it with a parity test, plus an additional subject-independent leave-one-subject-out evaluation that the paper did not perform.
+Knee electroarthrography (EAG) classification research that began during my master's studies and led to a published study I co-authored ([Lee, Jang & Chang, *BMC Musculoskeletal Disorders*, 2025](https://doi.org/10.1186/s12891-025-08939-8)). The project includes a PyTorch reimplementation of the original TensorFlow/Keras pipeline, checked against it with a parity test, plus an additional subject-independent leave-one-subject-out evaluation that the paper did not perform.
 
 ### BankMichi — Multilingual AI Banking Assistant
 
